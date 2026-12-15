@@ -1,4 +1,42 @@
 # Ejercicios-de-Python
+## Ejercicios_Listas
+1. Ejercicios de listas
+Ejercicio 1. Números aleatorios
+Crear una lista con 10 números aleatorios del 1 al 10. Después,
+mostrar cada número junto con su cuadrado y su cubo.
+<img width="476" height="244" alt="image" src="https://github.com/user-attachments/assets/7a103929-078a-4c7a-a92e-dc7f13ec35ce" />
+
+Ejercicio 2. Invertir una lista	
+➢ Crear una lista con 5 cadenas de caracteres introducidas por teclado.	
+➢ Copiar sus elementos en otra lista, pero en orden inverso.	
+➢ Mostrar la segunda lista.
+<img width="248" height="136" alt="image" src="https://github.com/user-attachments/assets/39f60588-4bd6-40fb-a8ed-dd8066bd8f0b" />
+
+Ejercicio 3. Notas de un alumno	
+Leer por teclado las 5 notas de un alumno (entre 0 y 10). Mostrar:	
+● Todas las notas.	
+● La nota media.	
+● La nota más alta.	
+● La nota más baja.	
+<img width="433" height="251" alt="image" src="https://github.com/user-attachments/assets/1b621cf2-d8a5-4732-82b9-ae869ff46b5d" />
+
+Ejercicio 4. Introducir números	
+Crear una lista que vaya almacenando números introducidos por teclado hasta que se introduzca un número negativo.	5
+Al finalizar, mostrar únicamente los números guardados.	
+<img width="428" height="177" alt="image" src="https://github.com/user-attachments/assets/f99d9e1c-3c79-4491-9979-c1a0ae1e65bc" />
+
+Ejercicio 5. Ordenar números	
+Crear una lista de 10 números aleatorios y ordenar sus elementos de menor a mayor.	
+<img width="369" height="194" alt="image" src="https://github.com/user-attachments/assets/58b394d0-81de-4225-ad8f-b4dcfa699353" />
+
+2. Ejercicio 6	
+Ejercicio 6. Meses del año	
+Crear un programa que solicite al usuario un número de mes (por ejemplo, 4) y muestre:	
+- El nombre del mes.	
+- El número de días que tiene.	
+Para simplificar, febrero tendrá 28 días.
+<img width="562" height="141" alt="image" src="https://github.com/user-attachments/assets/9e13b0a6-875d-43df-be14-95ee307e2fac" />
+
 ## Ejercicios_Repetitivos_2
 
 11. Introducir notas mientras sean positivas. Se pide:
